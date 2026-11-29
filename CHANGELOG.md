@@ -24,7 +24,7 @@ This release focuses on how long campfires burn, how they handle fuel, and how r
 ### Compatibility
 
 - Tested with Minecraft 1.20.1, Forge 47.3.0, and Java 17.
-- The build targets Minecraft 1.20.1 (declared range `[1.20.1,1.21)`). Minecraft 1.21.x has not been tested or ported.
+- The build targets Minecraft 1.20.1 (declared range `[1.20.1,1.20.2)`). Minecraft 1.21.x has not been tested or ported.
 - Compatibility with other mods remains unverified; no general compatibility guarantee is made. The included compatibility data alone does not confirm runtime compatibility.
 - Vanilla smelting fuels were tested with coal and lava buckets. Modded fuel integration is not yet verified.
 
